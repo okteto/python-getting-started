@@ -3,7 +3,7 @@ FROM python:3.15.2-trixie AS dev
 # The cache mounts keep the pip cache in the Okteto Build Service, which
 # reuses it between builds. The tests of the Okteto Manifest use the same cache
 RUN --mount=type=cache,target=/root/.cache/pip \
-    pip install pydevd-pycharm==263.7307.329
+    pip install pydevd-pycharm==263.8311.121
 
 WORKDIR /usr/src/app
 COPY requirements.txt .
